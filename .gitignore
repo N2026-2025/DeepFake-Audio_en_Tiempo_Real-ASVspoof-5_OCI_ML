@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Profiling/test scripts (temporary)
+profile_test.py
+profile_test2.py
+profile_test3.py
+verify.py
+
+# Test output directories
+metadata_test/
+metadata_test_build/
+metadata_test_build2/

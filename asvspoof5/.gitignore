@@ -1,0 +1,18 @@
+# Dataset (105 GB FLAC audio - never commit raw data)
+asvspoof5/data/raw/
+asvspoof5/data/protocols/*.tar.gz
+asvspoof5/data/protocols/*.tar
+
+# Generated features
+asvspoof5/features/
+
+# Large binary artifacts (regenerable from protocols)
+asvspoof5/data/metadata/*.parquet
+
+# IDE / editor
+*.swp
+*~
+*.vscode/
+*.idea/
+.venv/
+venv/

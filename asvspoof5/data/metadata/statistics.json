@@ -1,0 +1,153 @@
+{
+  "total_rows": 2123355,
+  "by_set_type": {
+    "eval": 1516408,
+    "dev": 424590,
+    "train": 182357
+  },
+  "by_track": {
+    "2": 1119274,
+    "1": 1004081
+  },
+  "by_key": {
+    "spoof": 815262,
+    "bonafide": 188819
+  },
+  "by_attack_label": {
+    "bonafide": 800271,
+    "A28": 59548,
+    "A17": 59546,
+    "A29": 59537,
+    "A23": 59509,
+    "A25": 59501,
+    "A26": 59497,
+    "A22": 59492,
+    "A18": 59468,
+    "A21": 59455,
+    "A24": 59416,
+    "A27": 59151,
+    "A30": 59019,
+    "A31": 58754,
+    "A32": 58296,
+    "A20": 54411,
+    "A19": 53410,
+    "A13": 27404,
+    "A11": 27404,
+    "A15": 27404,
+    "A16": 27404,
+    "A09": 27404,
+    "A14": 27404,
+    "A10": 27404,
+    "A12": 27404,
+    "A05": 20445,
+    "A02": 20445,
+    "A08": 20445,
+    "A07": 20445,
+    "A06": 20445,
+    "A03": 20445,
+    "A01": 20445,
+    "A04": 20445
+  },
+  "by_asv_key": {
+    "nontarget": 542823,
+    "spoof": 505540,
+    "target": 68629
+  },
+  "speakers_by_set": {
+    "train": 400,
+    "dev": 785,
+    "eval": 737
+  },
+  "codec_configs": {
+    "C1": {
+      "codec": "opus_wb",
+      "codec_q": "5",
+      "bitrate_kbps": "30"
+    },
+    "C2": {
+      "codec": "arm_wb",
+      "codec_q": "5",
+      "bitrate_kbps": "23.05"
+    },
+    "C3": {
+      "codec": "speex_wb",
+      "codec_q": "5",
+      "bitrate_kbps": "34.2"
+    },
+    "C4": {
+      "codec": "encodec_wb",
+      "codec_q": "5",
+      "bitrate_kbps": "24"
+    },
+    "C5": {
+      "codec": "mp3_wb",
+      "codec_q": "5",
+      "bitrate_kbps": "220-260"
+    },
+    "C6": {
+      "codec": "m4a_wb",
+      "codec_q": "5",
+      "bitrate_kbps": "128"
+    },
+    "C7": {
+      "codec": "mp3_encodec_wb",
+      "codec_q": "5",
+      "bitrate_kbps": "See combination below"
+    },
+    "C8": {
+      "codec": "opus_nb",
+      "codec_q": "5",
+      "bitrate_kbps": "20"
+    },
+    "C9": {
+      "codec": "arm_nb",
+      "codec_q": "5",
+      "bitrate_kbps": "12.2"
+    },
+    "C10": {
+      "codec": "speex_nb",
+      "codec_q": "5",
+      "bitrate_kbps": "24.6"
+    },
+    "C11": {
+      "codec": "SGS23U_bluetooth ",
+      "codec_q": "8",
+      "bitrate_kbps": "-"
+    },
+    "NaN": {
+      "codec": NaN,
+      "codec_q": NaN,
+      "bitrate_kbps": NaN
+    },
+    "C7 CODEC_Q": {
+      "codec": "MP3 quality",
+      "codec_q": "encodec quality",
+      "bitrate_kbps": NaN
+    },
+    "1": {
+      "codec": "1",
+      "codec_q": "1",
+      "bitrate_kbps": NaN
+    },
+    "2": {
+      "codec": "4",
+      "codec_q": "1",
+      "bitrate_kbps": NaN
+    },
+    "3": {
+      "codec": "5",
+      "codec_q": "1",
+      "bitrate_kbps": NaN
+    },
+    "4": {
+      "codec": "5",
+      "codec_q": "4",
+      "bitrate_kbps": NaN
+    },
+    "5": {
+      "codec": "5",
+      "codec_q": "5",
+      "bitrate_kbps": NaN
+    }
+  }
+}
