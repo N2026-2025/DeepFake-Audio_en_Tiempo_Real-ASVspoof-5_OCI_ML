@@ -188,7 +188,7 @@ def train_spoof_detector(train_path, dev_path, output_dir, n_splits=5):
                 "min_dcf": float(fold_dcf),
                 "auc": float(fold_auc),
                 "threshold": float(fold_thr),
-                "best_iteration": int(clf.best_iteration or num_boost_rounds_default),
+                "best_iteration": int(clf.best_iteration or 300),
             }
         )
 
@@ -235,8 +235,6 @@ def main():
 
     train_spoof_detector(train_path, dev_path, output_dir, n_splits=args.n_splits)
 
-
-num_boost_rounds_default = 300
 
 if __name__ == "__main__":
     main()
